@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600&display=swap');
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 6px;
+  margin: 2em auto;
+  padding: 3em 2.4em 2.4em;
+  background: #fafafa;
+  border: 1px solid #ebebeb;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.15), 0 1px 2px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-card,
+.login-card * {
+  box-sizing: border-box;
+}
+
+.login-heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-heading h2 {
+  margin: 0;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.login-heading p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #475569;
+}
+
+.login-group {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+.login-input {
+  width: 100%;
+  border: 2px solid #7768ae;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 4px;
+  background: #fff;
+  color: #0f172a;
+}
+
+.login-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #0f172a;
+}
+
+.login-links a {
+  font-size: 12px;
+  font-weight: 600;
+  color: #0f172a;
+  text-decoration: none;
+}
+
+.login-links label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 11px 0;
+  background-color: #7768ae;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: opacity 0.2s ease;
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

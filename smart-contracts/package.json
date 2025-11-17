@@ -1,0 +1,19 @@
+{
+  "name": "real-estate-escrow",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate --network development",
+    "seed:dev": "truffle exec scripts/seed.js --network development",
+    "seed:sepolia": "truffle exec scripts/seed.js --network sepolia",
+    "export:frontend": "node scripts/export-abi.js",
+    "deploy:dev": "npm run migrate && npm run seed:dev && npm run export:frontend",
+    "deploy:sepolia": "truffle migrate --network sepolia && npm run seed:sepolia && npm run export:frontend"
+  },
+  "devDependencies": {
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "truffle": "^5.11.5",
+    "dotenv": "^16.4.5"
+  }
+}
